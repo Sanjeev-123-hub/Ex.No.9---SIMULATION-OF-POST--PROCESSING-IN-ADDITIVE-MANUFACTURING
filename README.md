@@ -55,8 +55,8 @@
 
 <img width="1902" height="853" alt="image" src="https://github.com/user-attachments/assets/89822e08-de18-442a-ab5d-dec3db62ba0b" />
 
-### Name: Kabira A
-### Register Number: 212224040146
+### Name: Sangeeth J
+### Register Number: 212225220089
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
